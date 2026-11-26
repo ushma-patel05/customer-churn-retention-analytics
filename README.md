@@ -72,7 +72,7 @@ account information, subscribed services and churn labels.
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ushma-patel05/customer-churn-retention-analytics
 cd customer-churn-retention-analytics
 ```
 
